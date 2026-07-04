@@ -1,0 +1,47 @@
+# Prerequisites
+*.user
+*.userossc
+*.userprefs
+
+# Dest and Build Folders
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+
+# Compiled Object files
+*.obj
+*.o
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.map
+*.tlog
+*.lastbuildstate
+*.recipe
+*.iobj
+*.ipdb
+
+# Packages
+packages/
+!packages.config
+
+# Temp / Log files
+*.log
+*.log.*
+*.tmp
+*.temp

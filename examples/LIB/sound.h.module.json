@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "..\\LIB\\Sound.h.obj",
+            "outputs": [
+                "C:\\Users\\ADI\\Desktop\\Cursed Aura\\Cursed Aura\\Cursed Aura\\examples\\LIB\\vc143.pdb",
+                "..\\LIB\\",
+                "C:\\Users\\ADI\\Desktop\\Cursed Aura\\Cursed Aura\\Cursed Aura\\examples\\LIB\\Sound.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Sound.h",
+                    "source-path": "c:\\users\\adi\\desktop\\cursed aura\\cursed aura\\cursed aura\\examples\\example_win32_directx11\\sound.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
